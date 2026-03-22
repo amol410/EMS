@@ -1,0 +1,99 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/Maven/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.ems:backend >---------------------------
+[INFO] Building Employee Management System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.3:run (default-cli) > test-compile @ backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.3:run (default-cli) < test-compile @ backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.3:run (default-cli) @ backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-03-23T00:31:15.656+05:30  INFO 16424 --- [employee-management-system] [           main] com.ems.backend.BackendApplication       : Starting BackendApplication using Java 24.0.2 with PID 16424 (C:\Users\Admin\Desktop\Spring\Testing2\Employee-Management-Portal-v1.0\backend\target\classes started by Admin in C:\Users\Admin\Desktop\Spring\Testing2\Employee-Management-Portal-v1.0\backend)
+2026-03-23T00:31:15.660+05:30  INFO 16424 --- [employee-management-system] [           main] com.ems.backend.BackendApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-03-23T00:31:16.547+05:30  INFO 16424 --- [employee-management-system] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-23T00:31:16.609+05:30  INFO 16424 --- [employee-management-system] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2026-03-23T00:31:17.310+05:30  INFO 16424 --- [employee-management-system] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-23T00:31:17.326+05:30  INFO 16424 --- [employee-management-system] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-23T00:31:17.326+05:30  INFO 16424 --- [employee-management-system] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-23T00:31:17.393+05:30  INFO 16424 --- [employee-management-system] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1658 ms
+2026-03-23T00:31:17.595+05:30  INFO 16424 --- [employee-management-system] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-23T00:31:17.668+05:30  INFO 16424 --- [employee-management-system] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-23T00:31:18.229+05:30  INFO 16424 --- [employee-management-system] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-23T00:31:18.270+05:30  INFO 16424 --- [employee-management-system] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-23T00:31:18.522+05:30  INFO 16424 --- [employee-management-system] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e7d0db2
+2026-03-23T00:31:18.524+05:30  INFO 16424 --- [employee-management-system] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-23T00:31:18.605+05:30  WARN 16424 --- [employee-management-system] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-23T00:31:18.629+05:30  INFO 16424 --- [employee-management-system] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ems_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ems_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-23T00:31:19.698+05:30  INFO 16424 --- [employee-management-system] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-23T00:31:19.785+05:30  INFO 16424 --- [employee-management-system] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-23T00:31:19.875+05:30  INFO 16424 --- [employee-management-system] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-23T00:31:21.390+05:30  INFO 16424 --- [employee-management-system] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-23T00:31:21.395+05:30  INFO 16424 --- [employee-management-system] [           main] com.ems.backend.BackendApplication       : Started BackendApplication in 6.341 seconds (process running for 6.888)
+2026-03-23T00:31:34.607+05:30  INFO 16424 --- [employee-management-system] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-23T00:31:34.608+05:30  INFO 16424 --- [employee-management-system] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-23T00:31:34.608+05:30  INFO 16424 --- [employee-management-system] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.created_at,
+        e1_0.email,
+        e1_0.first_name,
+        e1_0.hire_date,
+        e1_0.last_name,
+        e1_0.phone,
+        e1_0.position,
+        e1_0.salary,
+        e1_0.updated_at 
+    from
+        employees e1_0 
+    order by
+        e1_0.id 
+    limit
+        ?, ?
+Hibernate: 
+    select
+        count(e1_0.id) 
+    from
+        employees e1_0

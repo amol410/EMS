@@ -1,0 +1,144 @@
+=========================================
+  TESTING ALL 6 VERSIONS SEQUENTIALLY
+=========================================
+
+This will test each version's backend API using curl commands.
+Each backend will be started, tested, and stopped before moving to the next.
+
+=========================================
+Starting v1.0 backend...
+=========================================
+  Backend PID: 1887
+  Log file: backend-v1.0.log
+  Waiting for backend to start...
+  ✓ Backend is ready after 3 seconds!
+
+=========================================
+Testing v1.0 - Basic Employee CRUD
+=========================================
+
+[1] Health Check
+✗ Backend not running (HTTP 500)
+
+Stopping v1.0 backend...
+SUCCESS: The process "java.exe" with PID 14296 has been terminated.
+SUCCESS: The process "java.exe" with PID 6960 has been terminated.
+SUCCESS: The process "java.exe" with PID 16424 has been terminated.
+Backend stopped.
+
+=========================================
+Starting v2.0 backend...
+=========================================
+  Backend PID: 1922
+  Log file: backend-v2.0.log
+  Waiting for backend to start...
+.  ✓ Backend is ready after 6 seconds!
+
+=========================================
+Testing v2.0 - JWT Authentication
+=========================================
+
+[1] Health Check
+✗ Backend not running (HTTP 500)
+
+Stopping v2.0 backend...
+SUCCESS: The process "java.exe" with PID 9980 has been terminated.
+SUCCESS: The process "java.exe" with PID 10676 has been terminated.
+SUCCESS: The process "java.exe" with PID 16276 has been terminated.
+SUCCESS: The process "java.exe" with PID 11936 has been terminated.
+SUCCESS: The process "java.exe" with PID 22280 has been terminated.
+Backend stopped.
+
+=========================================
+Starting v3.0 backend...
+=========================================
+  Backend PID: 1957
+  Log file: backend-v3.0.log
+  Waiting for backend to start...
+...  ✓ Backend is ready after 12 seconds!
+
+=========================================
+Testing v3.0 - Departments
+=========================================
+
+[1] Health Check
+✗ Backend not running (HTTP 401)
+
+Stopping v3.0 backend...
+SUCCESS: The process "java.exe" with PID 17880 has been terminated.
+SUCCESS: The process "java.exe" with PID 13432 has been terminated.
+SUCCESS: The process "java.exe" with PID 9916 has been terminated.
+Backend stopped.
+
+=========================================
+Starting v4.0 backend...
+=========================================
+  Backend PID: 2008
+  Log file: backend-v4.0.log
+  Waiting for backend to start...
+.  ✗ Backend process died!
+  Last 30 lines of log:
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/Maven/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.ems:backend >---------------------------
+[INFO] Building Employee Management System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.3:run (default-cli) > test-compile @ backend >>>
+✗ Skipping v4.0 tests (backend failed to start)
+
+=========================================
+Starting v5.0 backend...
+=========================================
+  Backend PID: 2070
+  Log file: backend-v5.0.log
+  Waiting for backend to start...
+...  ✓ Backend is ready after 12 seconds!
+
+=========================================
+Testing v5.0 - Payroll Management
+=========================================
+
+[1] Health Check
+✓ Backend is running (HTTP 500)
+
+[2] Register & Login as ADMIN
+✗ Failed to login
+
+Stopping v5.0 backend...
+SUCCESS: The process "java.exe" with PID 10164 has been terminated.
+SUCCESS: The process "java.exe" with PID 12540 has been terminated.
+SUCCESS: The process "java.exe" with PID 17876 has been terminated.
+Backend stopped.
+
+=========================================
+Starting v6.0 backend...
+=========================================
+  Backend PID: 2122
+  Log file: backend-v6.0.log
+  Waiting for backend to start...
+...  ✓ Backend is ready after 12 seconds!
+
+=========================================
+Testing v6.0 - Analytics & Performance
+=========================================
+
+[1] Health Check
+✗ Backend not running (HTTP 401)
+
+Stopping v6.0 backend...
+SUCCESS: The process "java.exe" with PID 4336 has been terminated.
+SUCCESS: The process "java.exe" with PID 7388 has been terminated.
+SUCCESS: The process "java.exe" with PID 14112 has been terminated.
+Backend stopped.
+
+=========================================
+  ALL TESTING COMPLETE!
+=========================================
+
+Check backend-v*.log files for detailed backend logs.
